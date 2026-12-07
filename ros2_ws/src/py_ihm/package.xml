@@ -4,7 +4,7 @@
   <name>py_ihm</name>
   <version>0.0.0</version>
   <description>PyQt5 control interface (IHM) for the ROS2 mobile robot</description>
-  <maintainer email="kerhoas@todo.todo">kerhoas</maintainer>
+  <maintainer email="ayoubnouayti63@gmail.com">Ayoub Nouayti</maintainer>
   <license>MIT</license>
 
   <exec_depend>rclpy</exec_depend>

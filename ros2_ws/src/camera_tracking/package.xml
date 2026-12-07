@@ -4,7 +4,7 @@
   <name>camera_tracking</name>
   <version>0.1.0</version>
   <description>RPI node: publishes the webcam image (raw and processed) and the barycentre of the selected colour</description>
-  <maintainer email="kerhoas@todo.todo">kerhoas</maintainer>
+  <maintainer email="ayoubnouayti63@gmail.com">Ayoub Nouayti</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>

@@ -13,8 +13,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='kerhoas',
-    maintainer_email='kerhoas@todo.todo',
+    maintainer='Ayoub Nouayti',
+    maintainer_email='ayoubnouayti63@gmail.com',
     description='PyQt5 control interface (IHM) for the ROS2 mobile robot',
     license='MIT',
     entry_points={
