@@ -1,0 +1,24 @@
+# STM32CubeIDE workspace metadata (IDE state, embedded browser profile)
+WORKSPACE_F411_uROS/.metadata/
+.metadata/
+
+# STM32 build output
+WORKSPACE_F411_uROS/base_robot/Debug/
+WORKSPACE_F411_uROS/base_robot/Release/
+
+# ROS2 colcon build output
+build/
+install/
+log/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
